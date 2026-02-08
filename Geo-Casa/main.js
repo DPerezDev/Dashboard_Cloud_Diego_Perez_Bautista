@@ -31,8 +31,6 @@ if(navigator.geolocation)
             
             //Mensaje
             polygon.bindPopup('<b>Hola, Vivo aqui en Tancazahuela Veracruz:</b> <br> Mis coordenadas son: ' + latitud + ', ' + longitud).openPopup();
-
-
         },
         ()=>{}
 

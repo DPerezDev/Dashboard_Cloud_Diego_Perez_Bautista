@@ -1,64 +1,97 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
+    <title>Prácticas en clase</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Practicas en clase</title>
-    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="layout.css">
 </head>
-<body class="bg-gray-100 text-gray-800 min-h-screen flex flex-col">
+<body>
 
-    <header class="bg-white shadow-md p-6 text-center">
-        <h1 class="text-3xl font-bold mb-2">Prácticas en clase</h1>
-        <nav class="space-x-4 text-blue-600 font-medium">
-            <a href="../index.html" class="hover:underline">Inicio</a>
-            <a href="../about.html" class="hover:underline">Acerca de</a>
-            <a href="../contact.html" class="hover:underline">Contacto</a>
-        </nav>
+    <header>
+        <div class="container header-content">
+            <h1>Prácticas en clase</h1>
+            <nav>
+                <a href="index.html" class="nav-link">Inicio</a>
+            </nav>
+        </div>
     </header>
 
+    <main class="container">
 
-    <main class="flex-grow max-w-6xl mx-auto p-6">
-        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div class="grid">
 
-            <!-- Tarjeta jajaja-->
-
-            <div class="bg-white p-6 rounded-xl shadow hover:shadow-lg transition">
-                <h2 class="text-xl font-semibold mb-2">Práctica 1</h2>
-                <p class="text-gray-600 mb-4">
-                    Iniciamos con una practica sencilla utilizando la estructura del formato JSON, trata del registro de un producto.
+            <div class="card">
+                <h2>Práctica 1: Registro Producto</h2>
+                <p>
+                    Iniciamos con una práctica sencilla utilizando la estructura del formato JSON, trata del registro de un producto.
                 </p>
-                <a href="Practica1.html" class="text-blue-600 font-medium hover:underline">
-                    Ver práctica 
-                </a>
+                <a href="../RegistroProducto/index.html" class="btn">Ver práctica</a>
             </div>
 
-            <div class="bg-white p-6 rounded-xl shadow hover:shadow-lg transition">
-                <h2 class="text-xl font-semibold mb-2">Práctica 2</h2>
-                <p class="text-gray-600 mb-4">
-                    En esta practica logramos mostra los sevicios que ofrece una empresa, la cual se mostraron en tarjetas, implicando el estado.
+            <div class="card">
+                <h2>Práctica 2: Mis Servicios en la Nube</h2>
+                <p>
+                    En esta práctica logramos mostrar los servicios que ofrece una empresa, los cuales se presentan en tarjetas, implicando su estado.
                 </p>
-                <a href="Practica2.html" class="text-blue-600 font-medium hover:underline">
-                    Ver práctica 
-                </a>
+                <a href="../Mis-Servicios/index.html" class="btn">Ver práctica</a>
             </div>
 
-            <div class="bg-white p-6 rounded-xl shadow hover:shadow-lg transition">
-                <h2 class="text-xl font-semibold mb-2">Práctica 3</h2>
-                <p class="text-gray-600 mb-4">
+            <div class="card">
+                <h2>Práctica 3: Geolocalización</h2>
+                <p>
                     Uso de geolocalización utilizando la longitud y la latitud.
                 </p>
-                <a href="Practica3.html" class="text-blue-600 font-medium hover:underline">
-                    Ver práctica 
-                </a>
+                <a href="../Geolocalizacion/index.html" class="btn">Ver práctica</a>
+            </div>
+
+            <div class="card">
+                <h2>Práctica 3: Localización de mi Casa</h2>
+                <p>
+                    Uso de geolocalización utilizando la longitud y la latitud para mostrar la ubicación de mi casa. Utilizamos figuras geométricas para marcar la ubicación exacta en el mapa.
+                </p>
+                <a href="../Geo-Casa/index.html" class="btn">Ver práctica</a>
+            </div>
+
+            <div class="card">
+                <h2>Práctica 4: Galería de Personajes de Dragon Ball</h2>
+                <p>
+                    Galería sobre los personajes de Dragon Ball con información detallada y animaciones interactivas.
+                </p>
+                <a href="../PRACTICA_API/index.html" class="btn">Ver práctica</a>
+            </div>
+
+            <div class="card">
+                <h2>Práctica 5: Integración de API en mi Proyecto</h2>
+                <p>
+                    Integración de una API en mi proyecto para mostrar información dinámica de los productos tecnológicos.
+                </p>
+                <a href="../PRACTICA_PROYECTO_MI_API/index.html" class="btn">Ver práctica</a>
+            </div>
+
+            <div class="card">
+                <h2>Práctica 6: Facebook</h2>
+                <p>
+                    Integración de una red social simulada similar a Facebook, donde los usuarios pueden seleccionar perfiles y ver publicaciones.
+                </p>
+                <a href="../Facebook/index.html" class="btn">Ver práctica</a>
+            </div>
+
+            <div class="card">
+                <h2>Práctica 7: DummyJSON</h2>
+                <p>
+                    En esta práctica se utilizó una API llamada DummyJSON para obtener datos ficticios y mostrarlos en una interfaz de usuario atractiva. Permite realizar búsquedas, filtrar la información, ver detalles de los productos, agregar productos nuevos, editar y eliminar productos.
+                </p>
+                <a href="../Práctica-DummyJSON/index.html" class="btn">Ver práctica</a>
             </div>
 
         </div>
+
+
     </main>
 
-
-    <footer class="bg-gray-800 text-white text-center p-4 mt-6">
-        <p>&copy; 2026 Prácticas en clase - Diego Pérez Bta</p>
+    <footer>
+        <p>&copy; 2026 Prácticas en clase - Diego Pérez Bautista</p>
     </footer>
 
 </body>
